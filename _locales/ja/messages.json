@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "X Bilingual"
+  },
+  "extDescription": {
+    "message": "X標準のGrok自動翻訳を再利用し、段落ごとの対訳・上下表示でバイリンガル閲覧。タイムライン・引用・長文・返信・ノート対応。"
+  },
+  "brandSub": {
+    "message": "X 標準の Grok 翻訳を再利用"
+  },
+  "toggleEnabledAria": {
+    "message": "バイリンガル表示を有効にする"
+  },
+  "labelLayout": {
+    "message": "レイアウト"
+  },
+  "layoutInterleaved": {
+    "message": "段落対訳"
+  },
+  "layoutStacked": {
+    "message": "上下表示"
+  },
+  "labelOrder": {
+    "message": "表示順"
+  },
+  "orderOrigFirst": {
+    "message": "原文を上に"
+  },
+  "orderTransFirst": {
+    "message": "訳文を上に"
+  },
+  "dividerTitle": {
+    "message": "区切り線を表示"
+  },
+  "dividerDescActive": {
+    "message": "原文と訳文の間に細い線を表示"
+  },
+  "dividerDescInactive": {
+    "message": "上下表示のみ有効"
+  },
+  "warnRefresh": {
+    "message": "設定を反映するには現在の X ページを再読み込みしてください"
+  },
+  "btnCollapse": {
+    "message": "折りたたむ"
+  }
+}

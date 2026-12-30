@@ -5,6 +5,31 @@ const DEFAULT_CONFIG = {
   showDivider: false,
 };
 
+function t(key, fallback = "") {
+  return chrome?.i18n?.getMessage?.(key) || fallback;
+}
+
+function applyI18n() {
+  const uiLang = chrome?.i18n?.getUILanguage?.();
+  if (uiLang) {
+    document.documentElement.lang = uiLang;
+  }
+  const title = t("extName");
+  if (title) {
+    document.title = title;
+  }
+  for (const el of document.querySelectorAll("[data-i18n]")) {
+    const msg = t(el.dataset.i18n);
+    if (msg) el.textContent = msg;
+  }
+  for (const el of document.querySelectorAll("[data-i18n-aria]")) {
+    const msg = t(el.dataset.i18nAria);
+    if (msg) el.setAttribute("aria-label", msg);
+  }
+}
+
+applyI18n();
+
 const enabledSwitch = document.getElementById("enabledSwitch");
 const dividerSwitch = document.getElementById("dividerSwitch");
 const dividerRow = document.getElementById("dividerRow");
@@ -32,7 +57,9 @@ function render(cfg) {
   dividerSwitch.setAttribute("aria-checked", String(Boolean(currentConfig.showDivider)));
   dividerSwitch.disabled = !enabled || !isStacked;
   dividerRow.classList.toggle("disabled", !isStacked);
-  dividerDesc.textContent = isStacked ? "在原文与译文间显示细线" : "仅上下结构生效";
+  dividerDesc.textContent = isStacked
+    ? t("dividerDescActive", "Thin line between original & translation")
+    : t("dividerDescInactive", "Stacked layout only");
 }
 
 function pushToActiveTab(cfg) {

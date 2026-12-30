@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "X Bilingual"
+  },
+  "extDescription": {
+    "message": "複用 X 原生 Grok 自動翻譯元件，提供沉浸式分段對照與上下結構雙語閱讀，支援動態、引用、長貼文、回覆與社群註記。"
+  },
+  "brandSub": {
+    "message": "複用原生 Grok 翻譯"
+  },
+  "toggleEnabledAria": {
+    "message": "啟用雙語"
+  },
+  "labelLayout": {
+    "message": "排版模式"
+  },
+  "layoutInterleaved": {
+    "message": "沉浸式"
+  },
+  "layoutStacked": {
+    "message": "上下結構"
+  },
+  "labelOrder": {
+    "message": "顯示順序"
+  },
+  "orderOrigFirst": {
+    "message": "原文在上"
+  },
+  "orderTransFirst": {
+    "message": "譯文在上"
+  },
+  "dividerTitle": {
+    "message": "顯示分隔線"
+  },
+  "dividerDescActive": {
+    "message": "在原文與譯文間顯示細線"
+  },
+  "dividerDescInactive": {
+    "message": "僅上下結構生效"
+  },
+  "warnRefresh": {
+    "message": "請重新整理目前 X 頁面以套用設定"
+  },
+  "btnCollapse": {
+    "message": "收合"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "X Bilingual"
+  },
+  "extDescription": {
+    "message": "Reuses X's native Grok translation for side-by-side bilingual reading across timelines, quotes, long posts, replies, and notes."
+  },
+  "brandSub": {
+    "message": "Powered by native Grok translation"
+  },
+  "toggleEnabledAria": {
+    "message": "Enable bilingual mode"
+  },
+  "labelLayout": {
+    "message": "Layout"
+  },
+  "layoutInterleaved": {
+    "message": "Interleaved"
+  },
+  "layoutStacked": {
+    "message": "Stacked"
+  },
+  "labelOrder": {
+    "message": "Display order"
+  },
+  "orderOrigFirst": {
+    "message": "Original first"
+  },
+  "orderTransFirst": {
+    "message": "Translation first"
+  },
+  "dividerTitle": {
+    "message": "Show divider"
+  },
+  "dividerDescActive": {
+    "message": "Thin line between original & translation"
+  },
+  "dividerDescInactive": {
+    "message": "Stacked layout only"
+  },
+  "warnRefresh": {
+    "message": "Please refresh the current X page to apply changes"
+  },
+  "btnCollapse": {
+    "message": "Show less"
+  }
+}

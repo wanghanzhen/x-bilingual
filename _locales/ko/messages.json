@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "X Bilingual"
+  },
+  "extDescription": {
+    "message": "X 기본 Grok 자동 번역을 그대로 활용해 단락별·상하 이중 언어 읽기를 제공합니다. 타임라인, 인용, 긴 글, 답글 및 노트 지원."
+  },
+  "brandSub": {
+    "message": "X 기본 Grok 번역 활용"
+  },
+  "toggleEnabledAria": {
+    "message": "이중 언어 사용"
+  },
+  "labelLayout": {
+    "message": "레이아웃"
+  },
+  "layoutInterleaved": {
+    "message": "단락 교차"
+  },
+  "layoutStacked": {
+    "message": "상하 배치"
+  },
+  "labelOrder": {
+    "message": "표시 순서"
+  },
+  "orderOrigFirst": {
+    "message": "원문 먼저"
+  },
+  "orderTransFirst": {
+    "message": "번역 먼저"
+  },
+  "dividerTitle": {
+    "message": "구분선 표시"
+  },
+  "dividerDescActive": {
+    "message": "원문과 번역 사이에 얇은 선 표시"
+  },
+  "dividerDescInactive": {
+    "message": "상하 배치에서만 적용"
+  },
+  "warnRefresh": {
+    "message": "설정을 적용하려면 현재 X 페이지를 새로고침하세요"
+  },
+  "btnCollapse": {
+    "message": "접기"
+  }
+}

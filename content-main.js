@@ -37,6 +37,9 @@
       order: "orig-first", // "orig-first" | "trans-first"
       showDivider: false, // 仅上下结构生效
     },
+    labels: {
+      collapse: "Show less",
+    },
     rafPending: false,
     origLFn: null,
     wrappedLFn: null,
@@ -182,7 +185,7 @@
               e.stopPropagation();
               setBoolField(env, origRef, "is_text_expanded", false);
             },
-            children: "收起",
+            children: state.labels.collapse,
           })
         : null;
 
@@ -576,7 +579,7 @@
     document.querySelectorAll(`[${HIDDEN_ATTR}]`).forEach((el) => el.removeAttribute(HIDDEN_ATTR));
   }
 
-  function applyConfigUpdate(partial) {
+  function applyConfigUpdate(partial, labels) {
     const prev = state.config;
     const next = {
       enabled: Boolean(partial.enabled ?? prev.enabled),
@@ -585,22 +588,31 @@
       showDivider: Boolean(partial.showDivider ?? prev.showDivider),
     };
 
+    const nextCollapse =
+      typeof labels?.collapse === "string" && labels.collapse.trim()
+        ? labels.collapse.trim()
+        : state.labels.collapse;
+    const labelChanged = nextCollapse !== state.labels.collapse;
+    if (labelChanged) {
+      state.labels.collapse = nextCollapse;
+    }
+
     const layoutChanged = prev.layout !== next.layout;
     const orderChanged = prev.order !== next.order;
     const enabledChanged = prev.enabled !== next.enabled;
     const dividerChanged = prev.showDivider !== next.showDivider;
-    if (!layoutChanged && !orderChanged && !enabledChanged && !dividerChanged) return;
+    if (!layoutChanged && !orderChanged && !enabledChanged && !dividerChanged && !labelChanged) return;
 
     state.config = next;
     applyConfigVars();
 
-    if (enabledChanged || layoutChanged || orderChanged) {
+    if (enabledChanged || layoutChanged || orderChanged || labelChanged) {
       clearInterleavedDom();
     }
-    if (enabledChanged || orderChanged) {
+    if (enabledChanged || orderChanged || labelChanged) {
       rerenderAllPatched();
     }
-    if (next.enabled && (enabledChanged || layoutChanged || orderChanged)) {
+    if (next.enabled && (enabledChanged || layoutChanged || orderChanged || labelChanged)) {
       scan();
     }
   }
@@ -609,7 +621,7 @@
     if (event.source !== window) return;
     const data = event.data;
     if (data?.source === MSG_SOURCE && data.type === "config" && data.payload) {
-      applyConfigUpdate(data.payload);
+      applyConfigUpdate(data.payload, data.labels);
     }
   });
 

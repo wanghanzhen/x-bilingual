@@ -7,12 +7,17 @@
     showDivider: false, // 仅上下结构生效
   };
 
+  const LABELS = {
+    collapse: chrome?.i18n?.getMessage?.("btnCollapse") || "Show less",
+  };
+
   function postConfig(cfg) {
     window.postMessage(
       {
         source: MSG_SOURCE,
         type: "config",
         payload: { ...DEFAULT_CONFIG, ...(cfg || {}) },
+        labels: LABELS,
       },
       window.location.origin
     );

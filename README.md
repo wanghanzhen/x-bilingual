@@ -30,7 +30,7 @@
 - **零侵入设计**：
   - 主动点击 X 原生「显示原文」时只保留一份原文，不重复也不隐身
   - 无全局 `window` 调试对象污染，无动态 `<style>` 注入，自动清理已卸载的旧 Fiber 引用
-  - 弹窗采用 shadcn/ui (Zinc) 风格，自动跟随系统亮暗色
+  - 弹窗采用 shadcn/ui (Zinc) 风格，自动跟随系统亮暗色，并内置多语言支持（`en` / `zh_CN` / `zh_TW` / `ja` / `ko`）
 
 ## 安装
 
@@ -65,6 +65,7 @@ x-bilingual/
 ├── popup.html         # 设置弹窗 UI（shadcn/ui Zinc 风格）
 ├── popup.js           # 设置弹窗交互与实时同步
 ├── icons/             # 扩展图标（SVG 源文件与 16/32/48/128 PNG）
+├── _locales/          # 多语言配置（en / zh_CN / zh_TW / ja / ko）
 ├── docs/              # README 演示截图
 ├── LICENSE            # MIT 协议
 └── README.md
