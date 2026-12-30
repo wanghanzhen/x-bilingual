@@ -64,6 +64,7 @@ x-bilingual/
 ├── styles.css         # 轻量布局样式与可选分割线
 ├── popup.html         # 设置弹窗 UI（shadcn/ui Zinc 风格）
 ├── popup.js           # 设置弹窗交互与实时同步
+├── icons/             # 扩展图标（SVG 源文件与 16/32/48/128 PNG）
 ├── docs/              # README 演示截图
 ├── LICENSE            # MIT 协议
 └── README.md
