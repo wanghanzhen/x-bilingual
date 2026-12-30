@@ -1,0 +1,68 @@
+.x-bilingual-divider {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.x-bilingual-divider:has(.x-bilingual-collapse) {
+  height: auto;
+  margin: 4px 0 6px;
+  gap: 8px;
+}
+
+:root[data-x-bilingual-divider="on"] .x-bilingual-divider {
+  height: auto;
+  margin: 8px 0;
+  gap: 8px;
+}
+
+:root[data-x-bilingual-divider="on"] .x-bilingual-divider::before {
+  content: "";
+  display: block;
+  flex: 1 1 auto;
+  height: 0;
+  border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.x-bilingual-collapse {
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  line-height: 1;
+}
+
+[data-xb-hidden="true"] {
+  display: none !important;
+}
+
+.x-bilingual-interleaved {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.x-bilingual-pair {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.x-bilingual-para {
+  margin: 0;
+  padding: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.x-bilingual-interleaved-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -6px;
+}

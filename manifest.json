@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "X Bilingual",
+  "version": "0.1.0",
+  "description": "复用 X 原生 Grok 自动翻译组件，提供沉浸式分段对照与上下结构双语阅读，支持信息流、引用、长推文、评论区与社区备注。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*"
+  ],
+  "action": {
+    "default_title": "X Bilingual",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": ["content-bridge.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": ["content-main.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
