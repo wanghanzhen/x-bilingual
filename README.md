@@ -4,6 +4,20 @@
 
 无需配置第三方翻译 API，零额外翻译请求，原生保留链接、`@mention`、`#hashtag`、`richtext` 等宽/加粗格式、RTL 排版和暗色模式。
 
+## 效果预览
+
+### 沉浸式（按段落交叉对照，含展开后一键「收起」）
+
+<img src="./docs/interleaved.png" width="560" alt="沉浸式按段双语对照" />
+
+### 上下结构（可选 `1px` 淡分割线）
+
+<img src="./docs/stacked-divider.png" width="560" alt="上下结构与可选分割线" />
+
+### 设置面板（shadcn/ui Zinc 风格）
+
+<img src="./docs/popup.png" width="288" alt="X Bilingual 设置面板" />
+
 ## 特性
 
 - **复用原生组件**：直接包裹 X 网页端的翻译切换组件，在同一 React 树内同时挂载原生原文组件与原生译文组件
@@ -50,6 +64,7 @@ x-bilingual/
 ├── styles.css         # 轻量布局样式与可选分割线
 ├── popup.html         # 设置弹窗 UI（shadcn/ui Zinc 风格）
 ├── popup.js           # 设置弹窗交互与实时同步
+├── docs/              # README 演示截图
 ├── LICENSE            # MIT 协议
 └── README.md
 ```
