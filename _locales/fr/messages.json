@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "X Bilingual"
+  },
+  "extDescription": {
+    "message": "Réutilise la traduction Grok native de X pour une lecture bilingue dans le fil, les citations, posts longs, réponses et notes."
+  },
+  "brandSub": {
+    "message": "Traduction Grok native de X"
+  },
+  "toggleEnabledAria": {
+    "message": "Activer le mode bilingue"
+  },
+  "labelLayout": {
+    "message": "Mise en page"
+  },
+  "layoutInterleaved": {
+    "message": "Intercalé"
+  },
+  "layoutStacked": {
+    "message": "Empilé"
+  },
+  "labelOrder": {
+    "message": "Ordre d'affichage"
+  },
+  "orderOrigFirst": {
+    "message": "Original en haut"
+  },
+  "orderTransFirst": {
+    "message": "Traduit en haut"
+  },
+  "dividerTitle": {
+    "message": "Afficher le séparateur"
+  },
+  "dividerDescActive": {
+    "message": "Ligne fine entre l'original et la traduction"
+  },
+  "dividerDescInactive": {
+    "message": "Mode empilé uniquement"
+  },
+  "warnRefresh": {
+    "message": "Actualisez la page X en cours pour appliquer les réglages"
+  },
+  "btnCollapse": {
+    "message": "Voir moins"
+  }
+}
